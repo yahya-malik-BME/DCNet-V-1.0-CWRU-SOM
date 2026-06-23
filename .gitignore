@@ -20,7 +20,7 @@ DATA/
 checkpoints/
 logs/
 
-# Claude Code (editor tooling)
+# Editor tooling
 .claude/
 
 # macOS
